@@ -1,0 +1,15 @@
+{
+  "repo": 1,
+  "name": "speakslow-stats",
+  "what": "聲聲慢使用統計與排行榜 API（只收計數，不收逐字稿內容）",
+  "kind": "tool",
+  "work": {
+    "guide": "README.md",
+    "run": "npm start",
+    "test": "npm test"
+  },
+  "box": {
+    "node": "22",
+    "start": "node index.js"
+  }
+}
